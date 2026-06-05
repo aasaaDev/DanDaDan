@@ -1,5 +1,5 @@
 cwd := `pwd`
-theme := "MyTheme"
+theme := "DanDaDan"
 
 init:
     #!/usr/bin/env bash
