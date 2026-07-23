@@ -12,6 +12,7 @@
 | --- | --- | --- |
 | [![Code Garden](https://placehold.co/180x50/000000/FFFFFF?text=Code+Garden&font=Oswald)](https://github.com/jacobfranco/Code-Garden) | A sleek and transparent, color-agnostic theme. | [jacobfranco](https://github.com/jacobfranco) |
 | [![Vanta Black](https://placehold.co/180x50/000000/FFFFFF?text=Vanta+Black&font=Oswald)](https://github.com/rishav12s/Vanta-Black) | Vanta Black inspired theme having the deepest blacks | [rishav12s](https://github.com/rishav12s) |
+| [![DanDaDan](https://placehold.co/180x50/00000/d2546a?text=DanDaDan&font=Oswald)](https://github.com/aasaaDev/DanDaDan) | HyDE theme inspired by the anime DanDaDan. | [aasaaDev](https://github.com/aasaaDev) |
 | [![Bad Blood](https://placehold.co/180x50/030000/DF1010?text=Bad+Blood&font=Oswald)](https://github.com/HyDE-Project/hyde-gallery/tree/Bad-Blood) | Red & Black based theme. | [HyDE-Project](https://github.com/HyDE-Project) |
 | [![Crimson-Blue](https://placehold.co/180x50/0A0005/CCD7FF?text=Crimson-Blue&font=Oswald)](https://github.com/amit-0i/Crimson-Blue) | Red with Blue vibes | [amit-0i](https://github.com/amit-0i) |
 | [![Obsidian-Purple](https://placehold.co/180x50/07040C/BDA8DC?text=Obsidian-Purple&font=Oswald)](https://github.com/amit-0i/Obsidian-Purple) | Where mystery meets elegance. | [amit-0i](https://github.com/amit-0i) |
@@ -64,7 +65,6 @@
 | [![Windows 11](https://placehold.co/180x50/277AE6/D2DCFD?text=Windows+11&font=Oswald)](https://github.com/HyDE-Project/hyde-gallery/tree/Windows-11) | We love Windows! Wew | [T-Crypt](https://github.com/T-Crypt) |
 | [![Amethyst-Aura](https://placehold.co/180x50/5D69CE/A45785?text=Amethyst-Aura&font=Oswald)](https://github.com/jackpawlik1/Amethyst-Aura) | A vibrant purple-themed style with ethereal accents | [jackpawlik1](https://github.com/jackpawlik1) |
 | [![Chisa](https://placehold.co/180x50/d2546a/201b25?text=Chisa&font=Oswald)](https://github.com/Frz013/Chisa) | HyDE theme inspired by Chisa from Wuthering Waves. | [Frz013](https://github.com/Frz013) |
-| [![DanDaDan](https://placehold.co/180x50/d2546a/201b25?text=DanDaDan&font=Oswald)](https://github.com/aasaaDev/DanDaDan) | HyDE theme inspired by the anime DanDaDan. | [aasaaDev](https://github.com/aasaaDev) |
 | [![Mac OS](https://placehold.co/180x50/857990/B9D7EA?text=Mac+OS&font=Oswald)](https://github.com/HyDE-Project/hyde-gallery/tree/Mac-Os) | Official Theme | [T-Crypt](https://github.com/T-Crypt) |
 | [![Ice Age](https://placehold.co/180x50/00c1e4cc/0E2840B3?text=Ice+Age&font=Oswald)](https://github.com/saber-88/Ice-Age) | Winter based Ice Age theme for Hyde | [saber-88](https://github.com/saber-88) |
 | [![Nordic Blue](https://placehold.co/180x50/7B98B8/CAD7E1?text=Nordic+Blue&font=Oswald)](https://github.com/HyDE-Project/hyde-themes/tree/Nordic-Blue) | Official Theme | [prasanthrangan](https://github.com/prasanthrangan) |
