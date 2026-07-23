@@ -635,8 +635,8 @@
     "OWNER": "https://github.com/aasaaDev",
     "DESCRIPTION": "HyDE theme inspired by the anime DanDaDan.",
     "COLORSCHEME": [
-      "#d2546a",
-      "#201b25"
+      "000000",
+      "#d2546a"
     ]
   },
   {
